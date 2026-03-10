@@ -240,3 +240,16 @@ Developed for learning and demonstrating practical **SOC analyst skills**.
 # License
 
 This project is open source and available for educational purposes.
+## GeoIP Database Setup
+
+This project requires the GeoLite2 City database.
+
+Download it from:
+https://dev.maxmind.com/geoip/geolite2-free-geolocation-data
+
+Extract the file and place:
+
+GeoLite2-City.mmdb
+
+in the project root directory.
+
